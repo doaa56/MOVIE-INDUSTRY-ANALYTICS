@@ -1,0 +1,11 @@
+"item","rows"
+"Rows in original file",7668
+"Exact duplicate rows",0
+"Dropped: missing company, writer or star",21
+"Dropped: missing rating",71
+"Dropped: non-MPAA rating (TV-14, TV-MA, TV-PG, Approved)",15
+"Dropped: missing gross",162
+"Rows in cleaned file",7399
+"Budgets estimated (median of same genre and decade)",1980
+"Company names with spelling variants standardized",5
+"Films where year differs from release year (year is used)",1232
